@@ -5,7 +5,7 @@
 
 ### Rhoydel Jr. Elan
 
-`IT STUDENT` · `DEVELOPER IN PROGRESS` · `VIBE CODER`
+`IT STUDENT` · `DEVELOPER IN PROGRESS` ·
 
 *Learning, creating, and figuring things out one commit at a time.*
 
