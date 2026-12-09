@@ -1,78 +1,72 @@
 
 <div align="center">
 
-# ✦ GIN.EXE ✦
-### Rhoydel Jr. Elan | Gin · Ren
+# ✦ GIN | REN ✦
 
-`IT STUDENT` · `DEVELOPER` ·
+### Rhoydel Jr. Elan
 
-*Building things, breaking things, learning along the way.*
+`IT STUDENT` · `DEVELOPER IN PROGRESS` · `VIBE CODER`
 
-<img src="https://komarev.com/ghpvc/?username=rhoii&style=flat-square&color=718b68&label=PROFILE+VISITORS" />
+*Learning, creating, and figuring things out one commit at a time.*
+
+<img src="https://komarev.com/ghpvc/?username=rhoii&style=flat-square&color=718b68&label=VISITORS" alt="Profile views"/>
 
 </div>
 
 ---
 
-## ✦ PLAYER PROFILE
+## ✦ About Me
 
-<img align="right" width="190" src="https://media1.tenor.com/m/rai2fFtS0v8AAAAd/pixel-art-black-cat.gif" alt="Pixel cat"/>
+<img align="right" width="130" src="https://media1.tenor.com/m/rai2fFtS0v8AAAAd/pixel-art-black-cat.gif" alt="Pixel cat"/>
 
-Hey! I'm **Rhoydel**, also known as **Gin or Ren**.
+Hey! I'm **Rhoydel**, also known as Gin or Ren.
 
-I'm an IT student who enjoys exploring technology, experimenting with ideas, and turning random concepts into actual projects.
+I'm an IT student who enjoys exploring technology, building projects, and experimenting with different ideas.
 
-I'm not the best developer out there, but I'm determined to improve. I enjoy learning through experimentation, making mistakes, and figuring things out along the way.
-
-- 🎓 BS Information Technology
-- 🏫 University of Science and Technology of Southern Philippines
-- 💻 Interested in Web and Software Development
+- 🎓 BS Information Technology, USTP
+- 💻 Interested in Web & Software Development
 - 🌱 Currently learning new technologies
-- 🛠️ Enjoy building projects and vibe coding
-- ✉️ [rhoydelm@gmail.com](mailto:rhoydelm@gmail.com)
+- 🛠️ I enjoy building projects and vibe coding
+- 📫 [rhoydelm@gmail.com](mailto:rhoydelm@gmail.com)
 
 <br clear="right"/>
 
 ---
 
-<div align="center">
+## ✦ My Toolbox
 
-## ✦ SKILL INVENTORY ✦
+**Languages & Technologies**
 
-*Tools and abilities currently unlocked.*
-
-### Languages & Markup
-
+<p>
 <img src="https://skillicons.dev/icons?i=c,python,java,html,css,js,mysql" />
+</p>
 
-### Development Tools
+**Tools**
 
+<p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,react,laravel" />
-
-</div>
+</p>
 
 ---
 
-## ✦ QUEST LOG
-
-Some projects I've been working on.
+## ✦ Featured Projects
 
 | Project | Description |
-|:---|:---|
-| **SerbiSure** | A recruitment platform connecting homeowners with verified kasambahay and service workers. |
-| **BudgetMate** | A personal budgeting and expense-tracking application. |
+|---|---|
+| **SerbiSure** | Recruitment platform connecting homeowners with verified kasambahay. |
+| **BudgetMate** | Personal budgeting and expense-tracking application. |
+
+[Explore my repositories →](https://github.com/rhoii?tab=repositories)
 
 ---
 
+## ✦ GitHub Activity
+
 <div align="center">
 
-## ✦ PLAYER STATISTICS ✦
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rhoii&layout=compact&theme=transparent&hide_border=true" alt="Top languages"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=rhoii&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rhoii&layout=compact&hide_border=true&theme=transparent" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=rhoii&hide_border=true&theme=transparent" />
+<img src="https://streak-stats.demolab.com?user=rhoii&theme=transparent&hide_border=true" alt="GitHub streak"/>
 
 </div>
 
@@ -80,51 +74,35 @@ Some projects I've been working on.
 
 <div align="center">
 
-## ✦ SAVE POINT ✦
+## ✦ Outside the Code
 
-<img width="115" src="https://cdn.pixabay.com/animation/2025/04/05/10/44/10-44-27-197_512.gif" alt="Animated pixel coffee"/>
+🎮 Gaming · 🎌 Anime · 🎵 Music · ☕
 
-**Coffee break!**
+<img src="https://cdn.pixabay.com/animation/2025/04/05/10/44/10-44-27-197_512.gif" width="85" alt="Pixel coffee"/>
 
-*Powered by curiosity, late-night ideas, and coffee.*
+*Powered by curiosity and coffee.*
 
-</div>
+<br/>
 
----
+<img src="https://media1.tenor.com/m/rai2fFtS0v8AAAAd/pixel-art-black-cat.gif" width="100" alt="Pixel cat"/>
 
-<div align="center">
-
-## ✦ YOUR COMPANION ✦
-
-<img width="145" src="https://media1.tenor.com/m/rai2fFtS0v8AAAAd/pixel-art-black-cat.gif" alt="Pixel cat"/>
-
-`COMPANION #001`
-
-**Mochi**
-
-*Don't forget to save your progress.*
+**Mochi says hello!**
 
 ---
-
-## ✦ FIND ME ✦
 
 <a href="https://github.com/rhoii">
-<img src="https://img.shields.io/badge/GitHub-rhoii-718b68?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-718b68?style=flat-square&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://www.facebook.com/rhoydel.musa.9">
-<img src="https://img.shields.io/badge/Facebook-Connect-718b68?style=flat-square&logo=facebook&logoColor=white"/>
+<img src="https://img.shields.io/badge/Facebook-718b68?style=flat-square&logo=facebook&logoColor=white"/>
 </a>
-
 <a href="mailto:rhoydelm@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-718b68?style=flat-square&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-718b68?style=flat-square&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-`SYSTEM MESSAGE`
-
-**THANK YOU FOR VISITING MY LITTLE WORLD.**
+`THANKS FOR VISITING MY LITTLE CORNER OF THE INTERNET.`
 
 *See you in the next commit.*
 
