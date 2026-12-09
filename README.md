@@ -4,7 +4,7 @@
 # ✦ GIN.EXE ✦
 ### Rhoydel Jr. Elan | Gin · Ren
 
-`IT STUDENT` · `DEVELOPER` · `VIBE CODER`
+`IT STUDENT` · `DEVELOPER` ·
 
 *Building things, breaking things, learning along the way.*
 
