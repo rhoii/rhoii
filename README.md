@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# ✦ GIN | REN ✦
+# ✦ GIN ✦
 
 ### Rhoydel Jr. Elan
 
@@ -19,7 +19,7 @@
 
 <img align="right" width="130" src="https://media1.tenor.com/m/rai2fFtS0v8AAAAd/pixel-art-black-cat.gif" alt="Pixel cat"/>
 
-Hey! I'm **Rhoydel**, also known as Gin or Ren.
+Hey! I'm **Rhoydel**, also known as Gin.
 
 I'm an IT student who enjoys exploring technology, building projects, and experimenting with different ideas.
 
