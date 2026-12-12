@@ -104,6 +104,6 @@ I'm an IT student who enjoys exploring technology, building projects, and experi
 
 `THANKS FOR VISITING MY LITTLE CORNER OF THE INTERNET.`
 
-*See you in the next commit.*
+*See you in the next commit :D .*
 
 </div>
