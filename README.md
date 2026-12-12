@@ -26,7 +26,7 @@ I'm an IT student who enjoys exploring technology, building projects, and experi
 - 🎓 BS Information Technology, USTP
 - 💻 Interested in Web & Software Development
 - 🌱 Currently learning new technologies
-- 🛠️ I enjoy building projects and vibe coding
+- 🛠️ I enjoy building projects and breaking them :P
 - 📫 [rhoydelm@gmail.com](mailto:rhoydelm@gmail.com)
 
 <br clear="right"/>
