@@ -1,9 +1,9 @@
 
 <div align="center">
 
-# ✦ GIN ✦
+# ✦ RHOYDEL JR. ELAN ✦
 
-### Rhoydel Jr. Elan
+### Gin
 
 `IT STUDENT` · `DEVELOPER IN PROGRESS` ·
 
